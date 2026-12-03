@@ -570,6 +570,7 @@ class SimulationFactory:
             lon=self.location.get("longitude", 0.0),
             tz=self.location.get("timezone", "UTC"),
             capacity=capacity_wh / 22.2,
+            delta_t_min=self.delta_t,
         )
         return plane.get_mdp_power_params()
 

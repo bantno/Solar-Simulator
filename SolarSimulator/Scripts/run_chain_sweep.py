@@ -90,6 +90,9 @@ def provision_all(config_paths, workers=1):
                    wind_chain_needed(cfg),
                    (cfg.get("wind_chain") or {}).get("n_bins"),
                    str((cfg.get("wind_chain") or {}).get("bin_edges")),
+                   paths["solar_chain"],
+                   bool((cfg.get("solar_chain") or {}).get("enabled")),
+                   (cfg.get("solar_chain") or {}).get("n_bins"),
                    bool((cfg.get("historical_weather") or {}).get("enabled")))
             if sig in seen:
                 continue
